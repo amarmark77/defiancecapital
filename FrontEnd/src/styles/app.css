@@ -1,0 +1,106 @@
+.transactions-dashboard {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.summary-card {
+  position: relative;
+  min-height: 132px;
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+.summary-card .ant-statistic-title {
+  color: #4b5563;
+  font-weight: 600;
+}
+
+.summary-card .ant-statistic-content {
+  color: #111827;
+  font-weight: 800;
+}
+
+.summary-icon {
+  position: absolute;
+  right: 24px;
+  bottom: 24px;
+  display: flex;
+  width: 52px;
+  height: 52px;
+  padding: 15px;
+  border-radius: 50%;
+}
+
+.income-card .summary-icon {
+  color: #16a34a;
+  background: #dcfce7;
+}
+
+.expense-card .summary-icon {
+  color: #dc2626;
+  background: #fee2e2;
+}
+
+.balance-card .summary-icon {
+  color: #1677ff;
+  background: #dbeafe;
+}
+
+.count-card .summary-icon {
+  color: #475569;
+  background: #f1f5f9;
+}
+
+.transactions-table-card {
+  border-radius: 8px;
+}
+
+.transactions-filters {
+  width: 100%;
+  margin-bottom: 16px;
+}
+
+.filter-control,
+.date-filter,
+.search-filter,
+.sort-control {
+  min-width: 180px;
+}
+
+.search-filter {
+  max-width: 320px;
+}
+
+.transactions-table .ant-table-thead > tr > th {
+  color: #334155;
+  font-weight: 700;
+  background: #f8fafc;
+}
+
+.transaction-type-tag {
+  display: inline-flex;
+  gap: 8px;
+  align-items: center;
+  min-width: 92px;
+  padding: 3px 10px;
+  border-radius: 999px;
+}
+
+.modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+@media screen and (max-width: 767px) {
+  .transactions-filters,
+  .transactions-filters .ant-space-item,
+  .filter-control,
+  .date-filter,
+  .search-filter,
+  .sort-control {
+    width: 100%;
+    max-width: none;
+  }
+}
